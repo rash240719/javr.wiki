@@ -14,4 +14,4 @@ This method receives a `java.util.function.Consumer<String, Boolean>` object (wh
 This method receives an array of `Object`s and a `char` object, the array of objects holds the (two) values to be input to r language script.
 
 ## receiveOperations
-This method wraps the `receive` method.
+This method wraps the `receive` method, passing a handler that checks whether it is an unprocessed operation request, proceeds to print the received operation on console, creates an `Operation` object parsing a `Gson` from the `String` received in the message from the queue, executes the respective operation from the `RIntermediary` class, sets the result to an operation object, creates a new json String with the newly added result and sends it back for the client to receive.
