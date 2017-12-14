@@ -11,4 +11,7 @@ This method receives a java.util.function.Consumer<String> object (which can be 
 This method receives a java.util.function.Consumer<String, Boolean> object (which can be a lambda expression that returns a boolean value) which will be every message's delivery handler, its only difference with receive is it does not remain listening continously but instead it just does it until a single message comes through.
 
 ## sendOperation
-This method receives an array of Objects and a char object, the array of objects holds the (two) values to be input to the ongoing arithmetic operation.
+This method receives an array of Objects and a char object, the array of objects holds the (two) values to be input to r language script.
+
+## receiveOperations
+This method implements the receive method.
