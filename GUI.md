@@ -10,3 +10,4 @@ Shows javr's local version's menu, including the following options:
 * Send: allows the user to input and send a string message to the RabbitMQ remote.
 * Receive: receives and prints string messages from the RabbitMQ remote.
 * Say hello from r scripts: executes and r script from where the message "Hello World!!!" is printed in console.
+* Operate Arithmetic: displays a menu where the user can choose whether to operate an addition, subtraction, product or division.
